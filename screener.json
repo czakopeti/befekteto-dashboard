@@ -24,7 +24,7 @@
       "roi": 37.2,
       "de": 0.77,
       "qualityScore": 93,
-      "analystEpsGrowth": 242.6,
+      "analystEpsGrowth": 237.3,
       "epsRevPositive": true,
       "analystPriceTarget": 979.0
     },
@@ -52,7 +52,7 @@
       "roi": 22.3,
       "de": 0.92,
       "qualityScore": 88,
-      "analystEpsGrowth": 77.7,
+      "analystEpsGrowth": 54.5,
       "epsRevPositive": true,
       "analystPriceTarget": 215.0
     },
@@ -80,7 +80,7 @@
       "roi": 13.0,
       "de": 0.32,
       "qualityScore": 85,
-      "analystEpsGrowth": 30.1,
+      "analystEpsGrowth": 40.9,
       "epsRevPositive": true,
       "analystPriceTarget": 438.0
     },
@@ -94,7 +94,7 @@
       "roi": 15.4,
       "de": 0.6,
       "qualityScore": 82,
-      "analystEpsGrowth": 146.9,
+      "analystEpsGrowth": 134.0,
       "epsRevPositive": true,
       "analystPriceTarget": 519.17
     },
@@ -122,7 +122,7 @@
       "roi": 12.7,
       "de": 0.22,
       "qualityScore": 80,
-      "analystEpsGrowth": -20.0,
+      "analystEpsGrowth": -20.1,
       "epsRevPositive": false,
       "analystPriceTarget": 389.2
     },
@@ -136,7 +136,7 @@
       "roi": 11.8,
       "de": 0.42,
       "qualityScore": 75,
-      "analystEpsGrowth": 47.1,
+      "analystEpsGrowth": 47.4,
       "epsRevPositive": true,
       "analystPriceTarget": 356.21
     },
@@ -194,10 +194,10 @@
       "qualityScore": 62,
       "analystEpsGrowth": 95.8,
       "epsRevPositive": true,
-      "analystPriceTarget": 411.89
+      "analystPriceTarget": 411.93
     }
   ],
-  "updated": "2026-12-04T22:24:38.613954",
+  "updated": "2026-12-05T14:55:49.276936",
   "count": 14,
   "params": {
     "sma200_min": -30.0,
