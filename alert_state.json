@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "vix": 26.2,
-  "spx": 7047,
-  "gex_neg": false,
+  "date": "2026-12-11",
+  "vix": 23.2,
+  "spx": 7066,
+  "gex_neg": true,
   "af_lila": false,
   "trigger_weight": 3
 }
