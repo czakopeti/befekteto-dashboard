@@ -3631,5 +3631,19 @@
     "sector": "Technology",
     "industry": "Software - Infrastructure",
     "fetched": "2026-11-07T18:27:37.920804+00:00"
+  },
+  "RKT": {
+    "symbol": "RKT",
+    "name": "Rocket Companies, Inc.",
+    "sector": "Financial Services",
+    "industry": "Mortgage Finance",
+    "fetched": "2026-12-13T05:28:58.203099+00:00"
+  },
+  "SN": {
+    "symbol": "SN",
+    "name": "SharkNinja, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Furnishings, Fixtures & Appliances",
+    "fetched": "2026-12-13T05:28:58.351622+00:00"
   }
 }
