@@ -2,22 +2,22 @@
   "stocks": [
     {
       "ticker": "NVDA",
-      "price": 139.12,
-      "vsMA200": -29.9,
+      "price": 141.22,
+      "vsMA200": -28.8,
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "roe": 117.4,
       "roi": 56.0,
       "de": 0.15,
       "qualityScore": 100,
-      "analystEpsGrowth": 78.5,
+      "analystEpsGrowth": 74.2,
       "epsRevPositive": true,
-      "analystPriceTarget": 232.07
+      "analystPriceTarget": 231.21
     },
     {
       "ticker": "LRCX",
-      "price": 195.91,
-      "vsMA200": -29.7,
+      "price": 197.18,
+      "vsMA200": -29.3,
       "name": "Lam Research Corporation",
       "sector": "Technology",
       "roe": 70.1,
@@ -26,40 +26,40 @@
       "qualityScore": 100,
       "analystEpsGrowth": 82.9,
       "epsRevPositive": true,
-      "analystPriceTarget": 334.73
+      "analystPriceTarget": 330.07
     },
     {
       "ticker": "AMAT",
-      "price": 324.88,
-      "vsMA200": -26.6,
+      "price": 328.26,
+      "vsMA200": -25.8,
       "name": "Applied Materials, Inc.",
       "sector": "Technology",
       "roe": 43.4,
       "roi": 17.4,
       "de": 0.28,
       "qualityScore": 95,
-      "analystEpsGrowth": 96.5,
+      "analystEpsGrowth": 95.4,
       "epsRevPositive": true,
-      "analystPriceTarget": 543.11
+      "analystPriceTarget": 539.69
     },
     {
       "ticker": "NFLX",
-      "price": 61.76,
-      "vsMA200": -20.5,
+      "price": 61.53,
+      "vsMA200": -20.7,
       "name": "Netflix, Inc.",
       "sector": "Communication Services",
       "roe": 53.5,
       "roi": 17.1,
       "de": 0.6,
       "qualityScore": 92,
-      "analystEpsGrowth": 8.6,
+      "analystEpsGrowth": 6.7,
       "epsRevPositive": true,
       "analystPriceTarget": 83.24
     },
     {
       "ticker": "KLAC",
-      "price": 152.9,
-      "vsMA200": -15.5,
+      "price": 152.82,
+      "vsMA200": -15.6,
       "name": "KLA Corporation",
       "sector": "Technology",
       "roe": 91.4,
@@ -68,26 +68,12 @@
       "qualityScore": 88,
       "analystEpsGrowth": 77.7,
       "epsRevPositive": true,
-      "analystPriceTarget": 207.96
-    },
-    {
-      "ticker": "STX",
-      "price": 607.44,
-      "vsMA200": -15.1,
-      "name": "Seagate Technology Holdings PLC",
-      "sector": "Technology",
-      "roe": 259.4,
-      "roi": 37.2,
-      "de": 0.77,
-      "qualityScore": 88,
-      "analystEpsGrowth": 242.6,
-      "epsRevPositive": true,
-      "analystPriceTarget": 975.88
+      "analystPriceTarget": 206.81
     },
     {
       "ticker": "CRS",
-      "price": 315.52,
-      "vsMA200": -26.8,
+      "price": 312.81,
+      "vsMA200": -27.4,
       "name": "Carpenter Technology Corporatio",
       "sector": "Industrials",
       "roe": 27.8,
@@ -99,9 +85,23 @@
       "analystPriceTarget": 438.0
     },
     {
+      "ticker": "STX",
+      "price": 613.57,
+      "vsMA200": -14.2,
+      "name": "Seagate Technology Holdings PLC",
+      "sector": "Technology",
+      "roe": 259.4,
+      "roi": 37.2,
+      "de": 0.77,
+      "qualityScore": 83,
+      "analystEpsGrowth": 242.6,
+      "epsRevPositive": true,
+      "analystPriceTarget": 957.96
+    },
+    {
       "ticker": "GOOGL",
-      "price": 282.81,
-      "vsMA200": -15.3,
+      "price": 282.49,
+      "vsMA200": -15.4,
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
       "roe": 44.3,
@@ -114,7 +114,7 @@
     },
     {
       "ticker": "GOOG",
-      "price": 278.52,
+      "price": 278.61,
       "vsMA200": -15.9,
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
@@ -128,22 +128,22 @@
     },
     {
       "ticker": "ADBE",
-      "price": 203.85,
-      "vsMA200": -15.7,
+      "price": 205.09,
+      "vsMA200": -15.2,
       "name": "Adobe Inc.",
       "sector": "Technology",
       "roe": 61.3,
       "roi": 19.5,
       "de": 0.54,
       "qualityScore": 79,
-      "analystEpsGrowth": 68.6,
+      "analystEpsGrowth": 66.4,
       "epsRevPositive": true,
-      "analystPriceTarget": 232.0
+      "analystPriceTarget": 233.0
     },
     {
       "ticker": "ROST",
-      "price": 200.68,
-      "vsMA200": -10.8,
+      "price": 199.29,
+      "vsMA200": -11.4,
       "name": "Ross Stores, Inc.",
       "sector": "Consumer Cyclical",
       "roe": 43.0,
@@ -156,8 +156,8 @@
     },
     {
       "ticker": "INTU",
-      "price": 276.44,
-      "vsMA200": -16.9,
+      "price": 277.76,
+      "vsMA200": -16.5,
       "name": "Intuit Inc.",
       "sector": "Technology",
       "roe": 25.6,
@@ -170,8 +170,8 @@
     },
     {
       "ticker": "PODD",
-      "price": 138.8,
-      "vsMA200": -13.0,
+      "price": 137.76,
+      "vsMA200": -13.7,
       "name": "Insulet Corporation",
       "sector": "Healthcare",
       "roe": 28.9,
@@ -180,12 +180,26 @@
       "qualityScore": 70,
       "analystEpsGrowth": 26.2,
       "epsRevPositive": true,
-      "analystPriceTarget": 172.71
+      "analystPriceTarget": 172.54
+    },
+    {
+      "ticker": "TJX",
+      "price": 140.01,
+      "vsMA200": -5.0,
+      "name": "TJX Companies, Inc. (The)",
+      "sector": "Consumer Cyclical",
+      "roe": 61.4,
+      "roi": 13.0,
+      "de": 1.25,
+      "qualityScore": 62,
+      "analystEpsGrowth": 3.4,
+      "epsRevPositive": true,
+      "analystPriceTarget": 165.15
     },
     {
       "ticker": "STLD",
-      "price": 213.4,
-      "vsMA200": -6.8,
+      "price": 214.01,
+      "vsMA200": -6.5,
       "name": "Steel Dynamics, Inc.",
       "sector": "Basic Materials",
       "roe": 20.8,
@@ -198,8 +212,8 @@
     },
     {
       "ticker": "SYK",
-      "price": 290.12,
-      "vsMA200": -7.4,
+      "price": 290.35,
+      "vsMA200": -7.3,
       "name": "Stryker Corporation",
       "sector": "Healthcare",
       "roe": 16.0,
@@ -208,11 +222,11 @@
       "qualityScore": 49,
       "analystEpsGrowth": 73.0,
       "epsRevPositive": true,
-      "analystPriceTarget": 338.8
+      "analystPriceTarget": 339.04
     }
   ],
-  "updated": "2026-12-18T19:36:05.443806",
-  "count": 15,
+  "updated": "2026-12-19T11:15:26.295073",
+  "count": 16,
   "params": {
     "sma200_min": -30.0,
     "sma200_max": -5.0,
