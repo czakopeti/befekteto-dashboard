@@ -141,20 +141,6 @@
       "analystPriceTarget": 355.49
     },
     {
-      "ticker": "CDNS",
-      "price": 279.62,
-      "vsMA200": -15.1,
-      "name": "Cadence Design Systems, Inc.",
-      "sector": "Technology",
-      "roe": 22.9,
-      "roi": 10.5,
-      "de": 0.41,
-      "qualityScore": 67,
-      "analystEpsGrowth": 96.0,
-      "epsRevPositive": true,
-      "analystPriceTarget": 409.28
-    },
-    {
       "ticker": "TJX",
       "price": 139.58,
       "vsMA200": -5.1,
@@ -183,8 +169,8 @@
       "analystPriceTarget": 167.36
     }
   ],
-  "updated": "2026-12-25T20:28:12.765272",
-  "count": 13,
+  "updated": "2026-12-26T12:08:52.269148",
+  "count": 12,
   "params": {
     "sma200_min": -30.0,
     "sma200_max": -5.0,
