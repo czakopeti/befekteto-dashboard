@@ -1343,7 +1343,7 @@
   },
   "BRK.B": {
     "symbol": "BRK.B",
-    "fetched": "2026-12-19T18:04:11.483285+00:00",
+    "fetched": "2026-12-26T18:37:41.977052+00:00",
     "broken": true
   },
   "BBY": {
@@ -1656,7 +1656,7 @@
   },
   "BF.B": {
     "symbol": "BF.B",
-    "fetched": "2026-12-19T18:04:12.514123+00:00",
+    "fetched": "2026-12-26T18:37:42.669811+00:00",
     "broken": true
   },
   "BLDR": {
@@ -4411,7 +4411,7 @@
   },
   "FISV": {
     "symbol": "FISV",
-    "fetched": "2026-12-19T18:04:13.432697+00:00",
+    "fetched": "2026-12-26T18:37:44.306057+00:00",
     "broken": true
   },
   "F": {
@@ -11126,7 +11126,7 @@
   },
   "HONA": {
     "symbol": "HONA",
-    "fetched": "2026-11-21T20:21:09.752059+00:00",
+    "fetched": "2026-12-26T18:37:44.809416+00:00",
     "revenue_ttm": 18026000384,
     "gp_to_assets": null,
     "op_margin_ttm": 0.21058,
@@ -11136,7 +11136,7 @@
     "gross_margin_ttm": 0.34644002,
     "roa_ttm": null,
     "roe_ttm": null,
-    "roce_ttm": 0.0681775956054897,
+    "roce_ttm": 0.06097252344188223,
     "fcf_margin": null,
     "fcf_to_ocf": null,
     "rev_cagr_3y": 0.024,
@@ -11148,7 +11148,7 @@
   },
   "FERG": {
     "symbol": "FERG",
-    "fetched": "2026-11-21T20:21:09.135996+00:00",
+    "fetched": "2026-12-26T18:37:43.697698+00:00",
     "revenue_ttm": 32227201024,
     "gp_to_assets": null,
     "op_margin_ttm": 0.0861,
@@ -11158,7 +11158,7 @@
     "gross_margin_ttm": 0.30521,
     "roa_ttm": null,
     "roe_ttm": null,
-    "roce_ttm": 0.05853481108281183,
+    "roce_ttm": 0.058270907533701406,
     "fcf_margin": null,
     "fcf_to_ocf": null,
     "rev_cagr_3y": 0.095,
@@ -11409,5 +11409,32 @@
     "rd_intensity": null,
     "interest_coverage": null,
     "payout_ratio": 0.0
+  },
+  "LNG": {
+    "symbol": "LNG",
+    "fetched": "2026-12-26T18:37:43.171234+00:00",
+    "revenue_ttm": 22671998976,
+    "gp_to_assets": 0.2242265843283582,
+    "op_margin_ttm": 0.28542,
+    "net_margin_ttm": 0.134,
+    "debt_to_equity": 2.31295,
+    "operating_income_positive_count": 3,
+    "gross_margin_ttm": 0.34893,
+    "roa_ttm": 0.08611,
+    "roe_ttm": 0.39681998,
+    "roce_ttm": 0.08327884540787046,
+    "fcf_margin": 0.07929384691235442,
+    "fcf_to_ocf": 0.25041789442544027,
+    "rev_cagr_3y": 0.399,
+    "gm_trend_3y": null,
+    "op_margin_trend_2y": null,
+    "rd_intensity": null,
+    "interest_coverage": null,
+    "payout_ratio": 0.158
+  },
+  "ROIV": {
+    "symbol": "ROIV",
+    "fetched": "2026-12-26T18:37:45.314621+00:00",
+    "broken": true
   }
 }

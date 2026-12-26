@@ -3645,5 +3645,19 @@
     "sector": "Consumer Cyclical",
     "industry": "Furnishings, Fixtures & Appliances",
     "fetched": "2026-12-13T05:28:58.351622+00:00"
+  },
+  "LNG": {
+    "symbol": "LNG",
+    "name": "Cheniere Energy, Inc.",
+    "sector": "Energy",
+    "industry": "Oil & Gas Midstream",
+    "fetched": "2026-12-26T18:37:45.716616+00:00"
+  },
+  "ROIV": {
+    "symbol": "ROIV",
+    "name": "Roivant Sciences Ltd.",
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "fetched": "2026-12-26T18:37:45.891097+00:00"
   }
 }
